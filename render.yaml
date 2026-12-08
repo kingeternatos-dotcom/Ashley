@@ -4,3 +4,12 @@ services:
     runtime: static
     buildCommand: ""
     staticPublishPath: public
+  - type: web
+    name: andy-romantique
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: public
+    routes:
+      - type: rewrite
+        source: /
+        destination: /andy.html

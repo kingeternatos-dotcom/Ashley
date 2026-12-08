@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7ece4">
+  <title>Pour Andy, avec amour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-light" aria-hidden="true"></div>
+
+  <nav class="chapter-nav" aria-label="Pages">
+    <button class="chapter-dot active" data-page="0" aria-label="Page 1"><span>01</span></button>
+    <button class="chapter-dot" data-page="1" aria-label="Page 2"><span>02</span></button>
+    <button class="chapter-dot" data-page="2" aria-label="Page 3"><span>03</span></button>
+    <button class="chapter-dot" data-page="3" aria-label="Page 4"><span>04</span></button>
+  </nav>
+
+  <main class="story">
+    <section class="page page-one active" data-chapter="0">
+      <div class="page-copy">
+        <p class="eyebrow">Une histoire rien que pour toi</p>
+        <h1>Andy, tu es mon<br><em>plus beau hasard.</em></h1>
+        <p class="lede">Comme une chanson qu’on ne se lasse jamais d’écouter, comme un lever de soleil que l’on voudrait garder pour soi.</p>
+        <button class="rose-button next-page" type="button">
+          <span>Découvrir notre histoire</span>
+          <b aria-hidden="true">→</b>
+        </button>
+      </div>
+
+      <div class="moon-composition" aria-hidden="true">
+        <div class="moon"></div>
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="portrait-frame">
+          <div class="portrait-shape">
+            <span class="portrait-sun"></span>
+            <span class="portrait-silhouette"></span>
+          </div>
+        </div>
+        <span class="star star-a">✦</span>
+        <span class="star star-b">·</span>
+        <span class="star star-c">✦</span>
+      </div>
+
+      <div class="page-number">01 <span>/ 04</span></div>
+      <p class="scroll-cue">Faire défiler <span></span></p>
+    </section>
+
+    <section class="page page-two" data-chapter="1">
+      <header class="chapter-heading">
+        <p class="eyebrow">Tout ce que j’aime chez toi</p>
+        <h2>Une infinité de <em>petites raisons.</em></h2>
+      </header>
+
+      <div class="reason-grid">
+        <article class="reason-card" tabindex="0">
+          <span class="reason-index">01</span>
+          <div class="reason-art heart-art" aria-hidden="true"><span>♥</span></div>
+          <h3>Ton sourire</h3>
+          <p>Celui qui change toute la couleur d’une journée.</p>
+        </article>
+        <article class="reason-card" tabindex="0">
+          <span class="reason-index">02</span>
+          <div class="reason-art star-art" aria-hidden="true"><span>✦</span></div>
+          <h3>Ta lumière</h3>
+          <p>Celle qui rend les endroits ordinaires extraordinaires.</p>
+        </article>
+        <article class="reason-card" tabindex="0">
+          <span class="reason-index">03</span>
+          <div class="reason-art flower-art" aria-hidden="true"><span>❀</span></div>
+          <h3>Ta douceur</h3>
+          <p>Celle que l’on sent sans bruit, mais qui reste longtemps.</p>
+        </article>
+        <article class="reason-card" tabindex="0">
+          <span class="reason-index">04</span>
+          <div class="reason-art infinity-art" aria-hidden="true"><span>∞</span></div>
+          <h3>Notre avenir</h3>
+          <p>Tant de moments encore inconnus à vivre ensemble.</p>
+        </article>
+      </div>
+
+      <button class="round-next next-page" type="button" aria-label="Page suivante">↓</button>
+      <div class="page-number">02 <span>/ 04</span></div>
+    </section>
+
+    <section class="page page-three" data-chapter="2">
+      <div class="constellation" aria-hidden="true">
+        <svg viewBox="0 0 620 620">
+          <path d="M70 430 C150 350 182 405 244 278 S360 180 410 250 S500 310 554 156" />
+          <g class="constellation-stars">
+            <circle cx="70" cy="430" r="5"/><circle cx="244" cy="278" r="7"/><circle cx="410" cy="250" r="5"/><circle cx="554" cy="156" r="8"/>
+          </g>
+        </svg>
+        <div class="name-star">A</div>
+      </div>
+
+      <div class="promise-copy">
+        <p class="eyebrow">Ma promesse</p>
+        <h2>Je veux être la personne qui fera<br><em>briller tes yeux.</em></h2>
+
+        <div class="promise-list">
+          <button type="button" data-promise="être là dans les grands jours comme dans les plus calmes">
+            <span>01</span><strong>Je serai là</strong><i>+</i>
+          </button>
+          <button type="button" data-promise="faire des milliers de nouveaux souvenirs avec toi">
+            <span>02</span><strong>Je garderai nos souvenirs</strong><i>+</i>
+          </button>
+          <button type="button" data-promise="te rappeler chaque jour combien tu es précieux">
+            <span>03</span><strong>Je te choisis</strong><i>+</i>
+          </button>
+        </div>
+
+        <div class="promise-reveal" aria-live="polite"></div>
+      </div>
+
+      <button class="round-next next-page" type="button" aria-label="Page suivante">↓</button>
+      <div class="page-number">03 <span>/ 04</span></div>
+    </section>
+
+    <section class="page page-four" data-chapter="3">
+      <div class="petal-field" aria-hidden="true"></div>
+      <div class="final-envelope" id="finalEnvelope">
+        <div class="seal">♥</div>
+        <p class="eyebrow">Une dernière chose...</p>
+        <h2>Tu es mon préféré,<br><em>Andy.</em></h2>
+        <p class="final-message">Dans toutes les histoires possibles, c’est à tes côtés que j’aimerais écrire la suite.</p>
+
+        <div class="hug-counter">
+          <button id="loveButton" type="button" aria-label="Envoyer de l’amour">
+            <span class="love-core">♥</span>
+            <span id="loveCount">0</span>
+          </button>
+          <p>Appuie encore un peu sur mon coeur</p>
+        </div>
+
+        <button class="rose-button" id="openHeart" type="button">
+          <span>Ouvrir mon coeur</span>
+          <b aria-hidden="true">♥</b>
+        </button>
+      </div>
+
+      <dialog class="love-dialog" id="loveDialog">
+        <button class="dialog-close" type="button" aria-label="Fermer">×</button>
+        <div class="dialog-spark">✦</div>
+        <p class="eyebrow">Pour Andy</p>
+        <h2>Si je pouvais choisir<br><em>une seule étoile,</em></h2>
+        <p>Je choisirais celle qui ressemble à tes yeux.</p>
+        <div class="dialog-signature">Avec tout mon coeur <span>♥</span></div>
+      </dialog>
+
+      <div class="page-number">04 <span>/ 04</span></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
